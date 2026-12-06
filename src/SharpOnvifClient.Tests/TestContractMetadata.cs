@@ -326,7 +326,10 @@ namespace SharpOnvif.Tests
             operations.SetValue(null, null);
             using (DeviceClient.Create(Endpoint, new OnvifClientSettings())) { }
             Assert.IsNull(operations.GetValue(null), "making a client built its operations");
-            Assert.AreSame(DeviceClient.Operations, DeviceClient.Operations, "the operations are built once");
+
+            var built = DeviceClient.Operations;
+            Assert.IsNotNull(operations.GetValue(null), "asking built nothing");
+            Assert.AreSame(built, operations.GetValue(null), "the operations are built once");
         }
     }
 }
