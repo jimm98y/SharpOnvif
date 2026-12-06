@@ -4139,7 +4139,7 @@ namespace SharpOnvifServer.DeviceIO
                     writer.WriteElementString(Ns.Ver10DeviceIO, "Mode", SharpOnvifCommon.Onvif.EnumXml.ToXml(this.modeField[i]));
                 }
             }
-            writer.WriteElementString(Ns.Ver10DeviceIO, "DelayTimes", writer.JoinList(System.Array.ConvertAll(this.delayTimesField, x => writer.ToXml(x))));
+            writer.WriteElementString(Ns.Ver10DeviceIO, "DelayTimes", (this.delayTimesField == null ? null : writer.JoinList(System.Array.ConvertAll(this.delayTimesField, x => writer.ToXml(x)))));
             if (this.discreteFieldSpecified)
             {
                 writer.WriteElementString(Ns.Ver10DeviceIO, "Discrete", writer.ToXml(this.discreteField));

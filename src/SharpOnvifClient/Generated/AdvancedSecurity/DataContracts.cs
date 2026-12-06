@@ -11352,7 +11352,7 @@ namespace SharpOnvifClient.AdvancedSecurity
             {
                 writer.WriteAttributeString(null, "SelfSignedCertificateCreation", writer.ToXml(this.selfSignedCertificateCreationField));
             }
-            writer.WriteAttributeString(null, "X509Versions", writer.JoinList(System.Array.ConvertAll(this.x509VersionsField, x => writer.ToXml(x))));
+            writer.WriteAttributeString(null, "X509Versions", (this.x509VersionsField == null ? null : writer.JoinList(System.Array.ConvertAll(this.x509VersionsField, x => writer.ToXml(x)))));
             writer.WriteAttributeString(null, "MaximumNumberOfPassphrases", this.maximumNumberOfPassphrasesField);
             if (this.pKCS8RSAKeyPairUploadFieldSpecified)
             {
