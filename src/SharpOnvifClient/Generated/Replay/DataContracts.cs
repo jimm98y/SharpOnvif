@@ -126,7 +126,7 @@ namespace SharpOnvifClient.Replay
             {
                 writer.WriteAttributeString(null, "ReversePlayback", writer.ToXml(this.reversePlaybackField));
             }
-            writer.WriteAttributeString(null, "SessionTimeoutRange", writer.JoinList(System.Array.ConvertAll(this.sessionTimeoutRangeField, x => writer.ToXml(x))));
+            writer.WriteAttributeString(null, "SessionTimeoutRange", (this.sessionTimeoutRangeField == null ? null : writer.JoinList(System.Array.ConvertAll(this.sessionTimeoutRangeField, x => writer.ToXml(x)))));
             if (this.rTP_RTSP_TCPFieldSpecified)
             {
                 writer.WriteAttributeString(null, "RTP_RTSP_TCP", writer.ToXml(this.rTP_RTSP_TCPField));

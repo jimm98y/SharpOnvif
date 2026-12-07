@@ -56193,7 +56193,7 @@ namespace SharpOnvifCommon.Onvif
 
         protected override void WriteXmlAttributes(SharpOnvifCommon.Xml.IXmlWriter writer)
         {
-            writer.WriteAttributeString(null, "PTZRamps", writer.JoinList(System.Array.ConvertAll(this.pTZRampsField, x => writer.ToXml(x))));
+            writer.WriteAttributeString(null, "PTZRamps", (this.pTZRampsField == null ? null : writer.JoinList(System.Array.ConvertAll(this.pTZRampsField, x => writer.ToXml(x)))));
             writer.WriteAnyAttributes(this.anyAttrField);
         }
 
@@ -74932,7 +74932,7 @@ namespace SharpOnvifCommon.Onvif
         {
             base.WriteXmlAttributes(writer);
             writer.WriteAttributeString(null, "name", this.nameField);
-            writer.WriteAttributeString(null, "messageTypes", writer.JoinList(System.Array.ConvertAll(this.messageTypesField, x => writer.QualifiedNameToString(x))));
+            writer.WriteAttributeString(null, "messageTypes", (this.messageTypesField == null ? null : writer.JoinList(System.Array.ConvertAll(this.messageTypesField, x => writer.QualifiedNameToString(x)))));
             if (this.finalFieldSpecified)
             {
                 writer.WriteAttributeString(null, "final", writer.ToXml(this.finalField));
@@ -78710,12 +78710,12 @@ namespace SharpOnvifCommon.Onvif
 
         protected override void WriteXmlAttributes(SharpOnvifCommon.Xml.IXmlWriter writer)
         {
-            writer.WriteAttributeString(null, "GovLengthRange", writer.JoinList(System.Array.ConvertAll(this.govLengthRangeField, x => writer.ToXml(x))));
+            writer.WriteAttributeString(null, "GovLengthRange", (this.govLengthRangeField == null ? null : writer.JoinList(System.Array.ConvertAll(this.govLengthRangeField, x => writer.ToXml(x)))));
             if (this.maxAnchorFrameDistanceFieldSpecified)
             {
                 writer.WriteAttributeString(null, "MaxAnchorFrameDistance", writer.ToXml(this.maxAnchorFrameDistanceField));
             }
-            writer.WriteAttributeString(null, "FrameRatesSupported", writer.JoinList(System.Array.ConvertAll(this.frameRatesSupportedField, x => writer.ToXml(x))));
+            writer.WriteAttributeString(null, "FrameRatesSupported", (this.frameRatesSupportedField == null ? null : writer.JoinList(System.Array.ConvertAll(this.frameRatesSupportedField, x => writer.ToXml(x)))));
             writer.WriteAttributeString(null, "ProfilesSupported", writer.JoinList(this.profilesSupportedField));
             if (this.constantBitRateSupportedFieldSpecified)
             {

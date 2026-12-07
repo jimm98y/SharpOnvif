@@ -1155,10 +1155,10 @@ internal sealed class DataContractEmitter
         {
             string item = type.CsName.Substring(0, type.CsName.Length - 2);
             var itemType = type with { CsName = item };
-            string project = item == "string"
-                ? value
-                : "System.Array.ConvertAll(" + value + ", x => " + ScalarToXml(itemType, "x") + ")";
-            return $"writer.JoinList({project})";
+            // A string list joins as it is; any other list projects its items first, and an omitted
+            // (null) list stays null, so an optional attribute is left out instead of throwing.
+            if (item == "string") return $"writer.JoinList({value})";
+            return $"({value} == null ? null : writer.JoinList(System.Array.ConvertAll({value}, x => {ScalarToXml(itemType, "x")})))";
         }
 
         return type.XsdPrimitive switch

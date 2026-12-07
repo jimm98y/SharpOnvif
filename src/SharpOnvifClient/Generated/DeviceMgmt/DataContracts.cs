@@ -10652,7 +10652,7 @@ namespace SharpOnvifClient.DeviceMgmt
             {
                 writer.WriteAttributeString(null, "JsonWebToken", writer.ToXml(this.jsonWebTokenField));
             }
-            writer.WriteAttributeString(null, "SupportedEAPMethods", writer.JoinList(System.Array.ConvertAll(this.supportedEAPMethodsField, x => writer.ToXml(x))));
+            writer.WriteAttributeString(null, "SupportedEAPMethods", (this.supportedEAPMethodsField == null ? null : writer.JoinList(System.Array.ConvertAll(this.supportedEAPMethodsField, x => writer.ToXml(x)))));
             if (this.maxUsersFieldSpecified)
             {
                 writer.WriteAttributeString(null, "MaxUsers", writer.ToXml(this.maxUsersField));
