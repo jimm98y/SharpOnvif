@@ -6,7 +6,7 @@ A C# implementation of the Onvif interface - client as well as the server. All p
 > [doc/migration.md](doc/migration.md).
 
 ## SharpOnvifServer
-Onvif server provides NET8 and NET10 bindings generated from the Onvif WSDLs by
+Onvif server provides NET10 and NET11 bindings generated from the Onvif WSDLs by
 `WsdlGenerator`, hosted on ASP.NET Core. It makes it easy to implement only parts of the
 Onvif specification needed for your project.
 
@@ -140,7 +140,7 @@ Your Onvif service should now be discoverable on the network and you should be a
 See `Onvif.Server` sample project for a complete example.
 
 ## SharpOnvifClient
-Onvif client provides .NET Standard 2.0, .NET Framework 4.8.1, NET8.0 and NET10.0 bindings generated
+Onvif client provides .NET Standard 2.0, .NET Framework 4.7.2, NET10.0 and NET11.0 bindings generated
 from the Onvif WSDLs by `WsdlGenerator`, over `HttpClient`. `SimpleOnvifClient` wraps common API calls
 to get basic information from the camera and includes both Pull Point as well as Basic event subscriptions. 
 

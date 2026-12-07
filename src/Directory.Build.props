@@ -10,7 +10,7 @@
 		<PackageReadmeFile>README.md</PackageReadmeFile>
 		<RepositoryUrl>https://github.com/jimm98y/SharpOnvif</RepositoryUrl>
 		<RepositoryType>git</RepositoryType>
-		<PackageTags>camera;rtsp;onvif;onvif-client;onvif-camera;onvif-ptz;onvif-events;onvif-discovery;net8;net10</PackageTags>
+		<PackageTags>camera;rtsp;onvif;onvif-client;onvif-camera;onvif-ptz;onvif-events;onvif-discovery;net10;net11</PackageTags>
 		<NeutralLanguage>en-US</NeutralLanguage>
 		<AssemblyVersion>1.0.0</AssemblyVersion>
 		<FileVersion>$(Version)</FileVersion>

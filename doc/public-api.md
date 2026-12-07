@@ -13,7 +13,7 @@ SharpOnvifClient and SharpOnvifServer, and two checks run on every `dotnet build
   (`PackageValidationBaselineVersion` in each project, 0.11.4 now), and every binary or source
   breaking change fails the build with a CP error: a member added to an interface or an abstract
   class among them, which breaks whoever implements it. It also checks that the target frameworks
-  agree: what netstandard2.0 offers, net481, net8.0 and net10.0 have to offer too.
+  agree: what netstandard2.0 offers, net472, net10.0 and net11.0 have to offer too.
 
 ## Adding to the API
 
